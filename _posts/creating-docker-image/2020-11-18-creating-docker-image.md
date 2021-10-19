@@ -5,6 +5,7 @@ categories: jekyll update
 title: Creating Docker Image
 date: "2020-11-18 13:58:00"
 description: "In this article, I'll tell about how to create your own docker images."
+tags: docker bash nginx
 ---
 
 In order to make our own image, we are using <code>Dockerfile</code>
