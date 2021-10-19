@@ -3,12 +3,12 @@ layout: page
 title: Studio
 permalink: /studio/
 images:
-  - image_path: /images/landing_page.jpg
+  - image_path: /assets/img/landing_page.jpg
     title: Landing Page
-    link: /images/landing_page.jpg
-  - image_path: /images/ecs_concept.png
+    link: /assets/img/landing_page.jpg
+  - image_path: /assets/img/ecs_concept.png
     title: ECS Overview
-    link: /images/ecs_concept.png
+    link: /assets/img/ecs_concept.png
 ---
 
 <ul class="photo-gallery" >
