@@ -7,6 +7,7 @@ description: Cron jobs ensure to automate and schedule python jobs.
 title: Docker Basics
 date: "2020-11-18 11:50:00"
 description: "In this tutorial, I'll list most usefull docker commands."
+tags: docker nginx 
 ---
 
 In this tutorial, I'll list most usefull docker commands.

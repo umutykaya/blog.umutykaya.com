@@ -5,6 +5,7 @@ categories: jekyll update
 title: Enable SSH Password Authentication
 date: "2021-05-15 18:15:00"
 description: "Password authentication to Linux server"
+tags: AWS SSM SSH crypto security
 ---
 
 Bastion host itself has built-in integration with AWS SSM. So that, SSM Agent has been already configured by launching the project. All you need to do is setting password authentication to the host.

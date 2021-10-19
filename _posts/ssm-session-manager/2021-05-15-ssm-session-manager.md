@@ -5,6 +5,7 @@ categories: jekyll update
 title: "SSM Session Manager"
 date: 2021-05-15
 description: SSM Session Manager with port forwarding option.
+tags: AWS SSM bastionhost EC2
 ---
 
 AWS Systems Manager Agent (SSM Agent) is Amazon software that can be installed and configured on an EC2 instance, an on- premises server, or a virtual machine (VM). SSM Agent makes it possible for Systems Manager to update, manage, and configure these resources.

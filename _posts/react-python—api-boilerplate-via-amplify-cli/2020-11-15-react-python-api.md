@@ -5,6 +5,7 @@ categories: jekyll update
 title: React + Python API Boilerplate via Amplify CLI
 date: "2020-11-15"
 description: "In this tutorial, I'll try to let you know how to create a web application stack using AWS Amplify CLI."
+tags: AWS react python api amplify 
 ---
 In this tutorial, I'll try to let you know how to create a web application stack using AWS Amplify CLI.
 

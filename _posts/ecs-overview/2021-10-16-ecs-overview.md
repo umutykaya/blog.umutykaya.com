@@ -6,6 +6,7 @@ categories: jekyll update
 date: '2021-10-16 17:30:00'
 description: Cron jobs ensure to automate and schedule python jobs.
 comments: true
+tags: AWS ecs container docker devops 
 ---
 
 In this article, the goal is to describe common concepts that are using in Elastic Container Service of AWS. you can also find common SDLC (software development lifecycle) topics.

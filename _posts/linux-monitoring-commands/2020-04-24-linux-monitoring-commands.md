@@ -6,6 +6,7 @@ regenerate: true
 title: Linux monitoring commands
 date: "2020-04-24 16:29:06"
 description: "Here is a comprehensive guide that I thing beneficial while monitoring users."
+tags: linux monitoring system
 ---
 
 Common Linux systems need to be supervision by system admins.

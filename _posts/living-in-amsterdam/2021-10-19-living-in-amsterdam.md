@@ -5,9 +5,8 @@ comments: true
 categories: jekyll update
 date: '2021-10-19'
 description: Ready to go template
-tags: [amsterdam,tokyo]
+tags: amsterdam netherlands expat softwareengineering
 ---
-
 <!-- Image -->
 [![Amsterdam canal view](/assets/img/amsterdam_main.jpg "Amsterdam canal view")](/assets/img/amsterdam_main.jpg)
 
@@ -24,7 +23,6 @@ Hi there
 
 References:
 *  *Amsterdam canal view in Unsplash*  [https://unsplash.com/photos/QRtym77B6xk]( https://unsplash.com/photos/QRtym77B6xk)
-
 
 
 {% if page.comments %} 

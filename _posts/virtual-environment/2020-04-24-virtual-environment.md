@@ -6,6 +6,7 @@ regenerate: true
 title: Virtual Environment
 date: "2020-04-24 16:15:10"
 description: "Cron jobs ensure to automate and schedule python jobs."
+tags: linux venv virtualenvironment python
 ---
 
 Developers deealing with virtual environment to execute python codes, isolated from system packages and dependencies.
