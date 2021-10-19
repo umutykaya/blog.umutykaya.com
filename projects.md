@@ -2,11 +2,6 @@
 layout: page
 title: Projects
 permalink: /projects/
-images:
-  - image_path: /images/landing_page.jpg
-    title: Landing Page
-  - image_path: /images/ecs_concept.png
-    title: ECS Overview
 ---
 
 [![TypeScript](https://img.shields.io/badge/--3178C6?logo=typescript&logoColor=ffffff)](https://www.typescriptlang.org/)
@@ -22,10 +17,9 @@ images:
 <ul>
   {% for repository in site.github.public_repositories %}
     <li>
-      <a href="{{ repository.name }}">{{ repository.name }}</a>
+      <a href="{{ repository.html_url }}">{{ repository.name }}</a>
       {{ repository.description }}
       
     </li>
   {% endfor %}
 </ul>
-
