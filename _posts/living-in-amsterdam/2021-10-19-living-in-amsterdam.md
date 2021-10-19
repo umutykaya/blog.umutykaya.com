@@ -5,7 +5,18 @@ comments: true
 categories: jekyll update
 date: '2021-10-19'
 description: Ready to go template
+tags: jekyll tags pagination
 ---
+{% assign tags = site.tags | sort %}
+{% for tag in tags %}
+ <span class="site-tag">
+    <a href="/tag/{{ tag | first | slugify }}/"
+        style="font-size: {{ tag | last | size  |  times: 4 | plus: 80  }}%">
+            #{{ tag[0] | replace:'-', ' ' }} ({{ tag | last | size }})
+    </a>
+</span>
+{% endfor %}
+
 
 [![Amsterdam canal view](/assets/img/amsterdam_main.jpg "Amsterdam canal view")](/assets/img/amsterdam_main.jpg)
 

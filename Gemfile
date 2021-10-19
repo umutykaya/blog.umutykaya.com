@@ -25,3 +25,4 @@ gem "backports", "~> 3.21"
 gem "dotenv", "~> 2.7"
 
 gem "jekyll-admin", "~> 0.11.0"
+gem "jekyll-tagging", "~> 1.1"
