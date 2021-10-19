@@ -3,7 +3,7 @@ title: Living in Amsterdam
 layout: post
 comments: true
 categories: jekyll update
-date: '2020-11-18 13:58:00'
+date: '2021-10-19'
 description: Ready to go template
 ---
 
@@ -18,6 +18,7 @@ I've divided topics into 3 pillars:
 * Daily life challenges in Netherlands.
 * Paperworks for Turkish citizens. Applying as HSM and %30 tax rulling. 
 
+Hi there
 
 References:
 *  *Amsterdam canal view in Unsplash*  [https://unsplash.com/photos/QRtym77B6xk]( https://unsplash.com/photos/QRtym77B6xk)
