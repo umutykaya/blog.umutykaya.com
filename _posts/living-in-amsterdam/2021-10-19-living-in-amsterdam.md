@@ -7,6 +7,7 @@ date: '2021-10-19'
 description: Ready to go template
 tags: amsterdam netherlands expat softwareengineering
 ---
+
 <!-- Image -->
 [![Amsterdam canal view](/assets/img/amsterdam_main.jpg "Amsterdam canal view")](/assets/img/amsterdam_main.jpg)
 
@@ -14,12 +15,13 @@ Likewise each person, I had a dream place to work and live. In aspect, Amsterdam
 
 In this post, I would like to give some recommendations to expats that has a job offer and relocating to Netherlands. 
 
+
 I've divided topics into 3 pillars:   
-* How I found my current job ?
+* Finding a job in Amsterdam
 * Daily life challenges in Netherlands.
 * Paperworks for Turkish citizens. Applying as HSM and %30 tax rulling. 
-
-Hi there
+### Finding a job in Amsterdam
+In general, people always ask how to find a proper job in a foreign country. I was also asking to others who lives and works in another country.   
 
 References:
 *  *Amsterdam canal view in Unsplash*  [https://unsplash.com/photos/QRtym77B6xk]( https://unsplash.com/photos/QRtym77B6xk)

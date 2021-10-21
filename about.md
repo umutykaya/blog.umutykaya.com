@@ -1,12 +1,11 @@
 ---
-layout: page
 title: About
-permalink: /about/
+layout: page
+permalink: "/about/"
 ---
 
-I'm really curios person about technology and innovation. Please feel free to chat with me about ideas. I believe that innovation valuable whether it has been shared.
+I'm really curios man about technology and innovation. Please feel free to chat with me about ideas. Inspiration to run a personal blog "Innovation is only valuable when shared with people." was the idea. Besides that, I thought it was a good idea to express myself in writing. 
 
-[umutykaya](https://github.com/umutykaya)
+You can find detailed information about my background in the [resume](https://umutykaya.com/resume)
 
-
-[jekyll-organization]: https://github.com/jekyll
+Enjoy your reading  🍻
