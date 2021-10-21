@@ -3,14 +3,14 @@ layout: default
 comments: True
 categories: jekyll update
 regenerate: true
-title: Linux monitoring commands
+title: Linux Monitoring Commands
 date: "2020-04-24 16:29:06"
 description: "Here is a comprehensive guide that I thing beneficial while monitoring users."
 tags: linux monitoring system
 ---
 
-Common Linux systems need to be supervision by system admins.
-Here is a comprehensive guide that I thing beneficial while monitoring users.
+Common Linux commands need to be supervision by system admins.
+Here is a comprehensive guide that I find useful while monitoring servers.
 
 | Description |Command|
 |--|--|
