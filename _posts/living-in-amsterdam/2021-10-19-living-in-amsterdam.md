@@ -27,8 +27,11 @@ The decision to move Amsterdam was about to  explore a european country culture 
 
 Inevitable to improve technical skills, to sustain business. Contrary to popular belief, both social and technical skills are  important than technical skills. Besides, recruiters taking care of EQ as an indicator. Thats why, please do not skip to enjoy the life, travelling, having a hobby etc. 
 
-A software engineer is a life long learner and forever student. If you are failing, you should take a lesson from them. Guess, it sounds familiar concept for who is interested with (Machine Learning) [https://www.youtube.com/watch?v=HcqpanDadyQ] concepts. The machine can even learn from its failures. Why won't you ? Otherwise, become a prisoner of your arrogance
+A software engineer is a life long learner and forever student. If you are failing, you should take lessons from them. Guess, it sounds familiar concept for who is interested with (Machine Learning) [https://www.youtube.com/watch?v=HcqpanDadyQ] concepts. The machine can even learn from its failures. Why won't you ? Otherwise, become a prisoner of your arrogance.
 
+### Daily life facts
+
+You might thing that people can exclude from their relationships in a foreign country. One of the many advantage of being in Netherlands is open minded and flex environment. I can freely state people concerns that it will be difficult to adapt the culture, dont worry. Because most of the Amsterdamers are expats and diversify culture. Indeed, people respect you as an expat. You are like a football player that who transferred from far away. 
 
 
 ### References:
