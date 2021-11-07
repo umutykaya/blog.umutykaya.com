@@ -27,7 +27,7 @@ The decision to move Amsterdam was about to  explore a european country culture 
 
 Inevitable to improve technical skills, to sustain business. Contrary to popular belief, both social and technical skills are  important than technical skills. Besides, recruiters taking care of EQ as an indicator. Thats why, please do not skip to enjoy the life, travelling, having a hobby etc. 
 
-A software engineer is a life long learner and forever student. If you are failing, you should take lessons from them. Guess, it sounds familiar concept for who is interested with (Machine Learning) [https://www.youtube.com/watch?v=HcqpanDadyQ] concepts. The machine can even learn from its failures. Why won't you ? Otherwise, become a prisoner of your arrogance.
+A software engineer is a life long learner and forever student. If you are failing, you should take lessons from them. Guess, it sounds familiar concept for who is interested with [Machine Learning](https://www.youtube.com/watch?v=HcqpanDadyQ) concepts. The machine can even learn from its failures. Why won't you ? Otherwise, become a prisoner of your arrogance.
 
 ### Daily life facts
 

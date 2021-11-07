@@ -46,6 +46,7 @@ header_pages:
   - studio.md
   - projects.md
   - about.md
+  - donation.md
 
 
 plugins:
