@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 comments: True
 categories: jekyll update
 title: Enable SSH Password Authentication

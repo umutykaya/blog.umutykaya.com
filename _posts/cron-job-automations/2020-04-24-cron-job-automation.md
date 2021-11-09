@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 comments: True
 description: Cron jobs ensure to automate and schedule python jobs.
 title:  "Cron jobs automations"

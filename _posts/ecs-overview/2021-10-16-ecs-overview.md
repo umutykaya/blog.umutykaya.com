@@ -1,6 +1,6 @@
 ---
 title: ECS Overview
-layout: default
+layout: post
 regenerate: true
 categories: jekyll update
 date: '2021-10-16 17:30:00'
