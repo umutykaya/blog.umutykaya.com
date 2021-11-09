@@ -1,12 +1,12 @@
 ---
-title: ECS Overview
+title: Jekyll Starter
 layout: default
 regenerate: true
 categories: jekyll update
-date: '2021-10-16 17:30:00'
-description: Cron jobs ensure to automate and schedule python jobs.
+date: '2021-11-16 22:06:00'
+description: Jekyll starter static website. 
 comments: true
-tags: AWS ecs container docker devops 
+tags: AWS jekyll anplifu ruby blog bundle
 ---
 
 # Jekyll Starter 
