@@ -34,6 +34,8 @@ A software engineer is a life long learner and forever student. If you are faili
 You might thing that people can exclude from their relationships in a foreign country. One of the many advantage of being in Netherlands is open minded and flex environment. I can freely state people concerns that it will be difficult to adapt the culture, dont worry. Because most of the Amsterdamers are expats and diversify culture. Indeed, people respect you as an expat. You are like a football player that who transferred from far away. 
 
 
+You should definetely check credit card and payment methods. Maestro is one of the decent card that very widely used in Randstad region.
+
 ### References:
 *  *Amsterdam canal view in Unsplash*  [https://unsplash.com/photos/QRtym77B6xk]( https://unsplash.com/photos/QRtym77B6xk)
 
