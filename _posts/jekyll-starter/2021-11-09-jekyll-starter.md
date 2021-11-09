@@ -2,7 +2,7 @@
 title: Jekyll Starter
 layout: post
 categories: jekyll update
-date: '2021-11-09 23:30:00'
+date: '2021-11-09'
 description: Jekyll starter static website.
 comments: true
 tags: AWS jekyll anplifu ruby blog
