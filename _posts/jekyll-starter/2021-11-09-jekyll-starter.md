@@ -3,10 +3,10 @@ title: Jekyll Starter
 layout: default
 regenerate: true
 categories: jekyll update
-date: '2021-11-16 22:06:00'
+date: '2021-11-09 22:06:00'
 description: Jekyll starter static website. 
 comments: true
-tags: AWS jekyll anplifu ruby blog bundle
+tags: AWS jekyll anplifu ruby blog
 ---
 
 # Jekyll Starter 
