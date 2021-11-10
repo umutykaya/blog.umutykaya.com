@@ -1,5 +1,5 @@
 ---
-title: Living in Amsterdam
+title: Living in Netherlands
 layout: post
 comments: true
 categories: jekyll update
@@ -21,7 +21,7 @@ In this post, I would like to give some recommendations to expats that has a job
 
 ### Decision Stage
 
-The decision to move Amsterdam was about to  explore a european country culture and also economical and politics status of Turkey. I was working as a Cloud Engineer at [Commencis](https://www.commencis.com/) İstanbul R&D office. Thanks to Cloud Team that I had really concrete experience on various platforms. 
+The decision to move Amsterdam was about to  explore a European country culture and also economical and politics status of Turkey. I was working as a Cloud Engineer at [Commencis](https://www.commencis.com/) İstanbul R&D office. Thanks to Cloud Team that I had really concrete experience on various platforms. 
 
 Inevitable to improve technical skills, to sustain business. Contrary to popular belief, both social and technical skills are  important than technical skills. Besides, recruiters taking care of EQ as an indicator. Thats why, please do not skip to enjoy the life, travelling, having a hobby etc. 
 
@@ -34,14 +34,7 @@ You might thing that people can exclude from their relationships in a foreign co
 ### Financial tasks 
 You should definetely check credit card and payment methods. Maestro is one of the decent card that very widely used in Randstad region.  [Bunq](https://www.bunq.com/) was my choice of digital banking. It has refined solutions. I will be posting about it on upcoming posts. It is huge topic to study detailed.
 
-However I can mentiıon some of the notch features:
-* They are planting 10 trees within your friend invitation promise. Beside, each 100€ spent on your monthly payments will save a tree. 
-* No commission fees for card fulfillment. 
-* No commission between NL banks.
-* Fully digital banking experience. No paper.
-* CO2 negative approach by planting over 5 million trees
-* You can select how bunq will invest your money to green friendly way or not.
-* Easy to convert a business account hasle free without paperworks.
+
 
 ### References:
 *  *Amsterdam canal view in Unsplash*  [https://unsplash.com/photos/QRtym77B6xk]( https://unsplash.com/photos/QRtym77B6xk)
