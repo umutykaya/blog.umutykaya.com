@@ -8,7 +8,7 @@ comments: true
 tags: AWS jekyll anplifu ruby blog
 ---
 
-Today’s visual and digital world, there are various developer friendly generators. I picked [Jekyll](https://jekyllrb.com)  as a static site generator. Github has enormous impact on Jekyll.  They use ruby based documentation pages to promote code readiness. Definetely check how [Github Pages](https://pages.github.com)  is an amazing tooling to build static content. 
+In today’s visual and digital world, there are various developer friendly generators. I picked [Jekyll](https://jekyllrb.com)  as a static site generator. Github has enormous impact on Jekyll.  They use ruby based documentation pages to promote code readiness. Definetely check how [Github Pages](https://pages.github.com)  is an amazing tooling to build static content. 
 
 
 Tutorial coming soon !

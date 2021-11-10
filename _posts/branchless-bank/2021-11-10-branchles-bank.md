@@ -8,7 +8,7 @@ comments: true
 tags: green finance banking bunq 
 ---
 
-Top notch features:
+Top notch features of Bunq:
 * They are planting 10 trees within your friend invitation promise. Beside, each 100€ spent on your monthly payments will save a tree. 
 * No commission fees for card fulfillment. 
 * No commission between NL banks.
