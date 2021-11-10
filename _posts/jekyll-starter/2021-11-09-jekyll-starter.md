@@ -26,11 +26,11 @@ In today’s visual and digital world, there are various developer friendly gene
 * Ability to combine with frontend franeworks such as [Bootstrap](https://getbootstrap.com) and [Semantic UI](https://semantic-ui.com)
 * It has an integration option to cloud CMS platforms. For instance, CloudCannon, Forestry, Netlify or Siteleaf one of those.
 
-I'm going to tell more about usage and how to make your own Jekyll site. beforehand, made a checklist for you to start from scretch.
-
 > Jekyll does what you tell it to do -- no more, no less. It doesn't try to outsmart users by making bold assumptions, nor does it burden them with needless complexity and configuration. Put simply, Jekyll gets out of your way and allows you to concentrate on what truly matters: your content.
 > 
 > According to Jekyll's [readme](https://github.com/jekyll/jekyll/blob/master/README.markdown) 
+
+I'm going to tell more about usage and how to make your own Jekyll site. beforehand, made a checklist for you to start from scretch.
 
 ### Checklist
 Please check that list before you go:
