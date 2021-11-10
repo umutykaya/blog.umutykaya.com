@@ -14,10 +14,6 @@ tags: AWS jekyll anplifu ruby blog
 
 In today’s visual and digital world, there are various developer friendly generators. I picked [Jekyll](https://jekyllrb.com)  as a static site generator. Github has enormous impact on Jekyll. apart from that Jekyll was founded by Github. They use ruby based documentation pages to promote code readiness. Definetely check how [Github Pages](https://pages.github.com)  is an amazing tooling to build static content. 
 
-> Jekyll does what you tell it to do -- no more, no less. It doesn't try to outsmart users by making bold assumptions, nor does it burden them with needless complexity and configuration. Put simply, Jekyll gets out of your way and allows you to concentrate on what truly matters: your content.
-> 
-> According to Jekyll's [readme](https://github.com/jekyll/jekyll/blob/master/README.markdown) 
-
 ### Key benefits
 * Minimum investment time
 * Open source. It means that you can reach out many samples.
@@ -31,6 +27,10 @@ In today’s visual and digital world, there are various developer friendly gene
 * It has an integration option to cloud CMS platforms. For instance, CloudCannon, Forestry, Netlify or Siteleaf one of those.
 
 I'm going to tell more about usage and how to make your own Jekyll site. beforehand, made a checklist for you to start from scretch.
+
+> Jekyll does what you tell it to do -- no more, no less. It doesn't try to outsmart users by making bold assumptions, nor does it burden them with needless complexity and configuration. Put simply, Jekyll gets out of your way and allows you to concentrate on what truly matters: your content.
+> 
+> According to Jekyll's [readme](https://github.com/jekyll/jekyll/blob/master/README.markdown) 
 
 ### Checklist
 Please check that list before you go:
