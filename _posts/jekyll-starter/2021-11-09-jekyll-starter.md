@@ -11,12 +11,12 @@ tags: AWS jekyll anplifu ruby blog
 <!-- Image -->
 [![Jekyll main poster](/assets/img/jekyll_poster.jpeg "Jekyll main poster")](/assets/img/jekyll_poster.jpeg)
 
+
+In today’s visual and digital world, there are various developer friendly generators. I picked [Jekyll](https://jekyllrb.com)  as a static site generator. Github has enormous impact on Jekyll. apart from that Jekyll was founded by Github. They use ruby based documentation pages to promote code readiness. Definetely check how [Github Pages](https://pages.github.com)  is an amazing tooling to build static content. 
+
 > Jekyll does what you tell it to do -- no more, no less. It doesn't try to outsmart users by making bold assumptions, nor does it burden them with needless complexity and configuration. Put simply, Jekyll gets out of your way and allows you to concentrate on what truly matters: your content.
 > 
 > According to Jekyll's [readme](https://github.com/jekyll/jekyll/blob/master/README.markdown) 
-
-
-In today’s visual and digital world, there are various developer friendly generators. I picked [Jekyll](https://jekyllrb.com)  as a static site generator. Github has enormous impact on Jekyll. apart from that Jekyll was founded by Github. They use ruby based documentation pages to promote code readiness. Definetely check how [Github Pages](https://pages.github.com)  is an amazing tooling to build static content. 
 
 ### Key benefits
 * Minimum investment time
