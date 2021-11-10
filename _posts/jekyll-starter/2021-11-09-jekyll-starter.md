@@ -32,11 +32,11 @@ In today’s visual and digital world, there are various developer friendly gene
 
 I'm going to tell more about usage and how to make your own Jekyll site. beforehand, made a checklist for you to start from scretch.
 
-Checklist:
-[] Linux terminal. you can pick one on [gitpod](http://gitpod.io). 
-[] validate [Ruby gem](https://rubygems.org) installed. make sure that is in your path.
-[] Bundle package manager.  [bundler.io](https://bundler.io)
-[] 
+### Checklist
+Please check that list before you go:
+* Linux terminal. you can pick one on [gitpod](http://gitpod.io). 
+* validate [Ruby gem](https://rubygems.org) installed. make sure that is in your path.
+* Bundle package manager.  [bundler.io](https://bundler.io)
 
 
 ### Getting Started
