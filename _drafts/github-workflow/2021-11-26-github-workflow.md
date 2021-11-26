@@ -23,12 +23,24 @@ git init
 ```
 or 
 ```bash
-gh create repo <repo_name>
+gh create repo [REPO]
 ```
 Output:
 ```bash
 
 ```
+If you are facing difficulties with forced push to a branch.
+- Error: Nothing to compare, branches are entirely different commit histories
+
+```bash
+git checkout [BRANCH]   
+git branch master [BRANCH] -f   
+git checkout master   
+git push origin master -f
+```
+
+### References
+- Stackoverflow [entry](https://stackoverflow.com/questions/23344320/there-isnt-anything-to-compare-nothing-to-compare-branches-are-entirely-diffe/58657132#58657132)
 
 {% if page.comments %} 
 <div id="disqus_thread"></div>
