@@ -15,6 +15,7 @@ Be sure that you set the AWS profile correctly. Please go ahead and connect bast
 export AWS_PROFILE=profile-name
 aws ssm start-session --target instance-id
 ```
+
 ```bash
 sudo -i 
 vim /etc/ssh/sshd_config
