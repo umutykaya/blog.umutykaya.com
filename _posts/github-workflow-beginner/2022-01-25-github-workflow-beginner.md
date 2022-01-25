@@ -32,6 +32,7 @@ git commit -m 'Input commit message'
 ```bash
 git push origin [BRANCH_NAME]
 ```
+
 `BRANCH_NAME` indicates to a `master` or  newly name as `main`.
 If you need to know why new name is main. Check out [here](https://github.blog/changelog/2020-10-01-the-default-branch-for-newly-created-repositories-is-now-main/#:~:text=The%20default%20branch%20name%20for,%2Fsettings%2Frepository%2Ddefaults%20paged)
 
