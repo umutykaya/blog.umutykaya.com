@@ -3,7 +3,7 @@ layout: post
 comments: True
 categories: jekyll update
 title: Github Workflow Beginner
-date: "2021-11-26 17:15:00"
+date: "2022-01-25 17:11:00"
 description: "Common Github workflow "
 tags: git github bash version_control
 ---
