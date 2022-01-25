@@ -8,36 +8,28 @@ description: "Common Github workflow "
 tags: git github bash version_control
 ---
 
-The intent of this post to demonstrate common github workflow and how to use git. Github has a new CLI called `gh` in order to use Github from cli without logging in to website.
-
 ## Prerequisites
 You will need below client libraries installed on to you development environment. All you need to do is hitting the link. Then, use commands in your own [Terminal](https://support.apple.com/guide/terminal/welcome/mac).
-1. [Homebrew](https://brew.sh/)
-2. [Github CLI](https://cli.github.com/)
-3. [Git CLI](https://git-scm.com/download/mac)
+1. [Git CLI](https://git-scm.com/download/mac)
 
 
 To initialize a git repository in a `local` directory: 
 ```bash
 git init
 ```
-or 
-```bash
-gh create repo [REPO]
-```
-Output:
-```bash
-
-```
-If you are facing difficulties with forced push to a branch.
-- Error: Nothing to compare, branches are entirely different commit histories
 
 ```bash
-git checkout [BRANCH]   
-git branch master [BRANCH] -f   
-git checkout master   
-git push origin master -f
+git add .
 ```
+
+```bash
+git commit -m 'Input commit message'
+```
+
+```bash
+git push origin [BRANCH_NAME]
+```
+
 
 ### References
 - Stackoverflow [entry](https://stackoverflow.com/questions/23344320/there-isnt-anything-to-compare-nothing-to-compare-branches-are-entirely-diffe/58657132#58657132)
