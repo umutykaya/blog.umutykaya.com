@@ -32,7 +32,9 @@ git push origin [BRANCH_NAME]
 
 
 ### References
+- Git Explorer [application](https://gitexplorer.com/ )
 - Stackoverflow [entry](https://stackoverflow.com/questions/23344320/there-isnt-anything-to-compare-nothing-to-compare-branches-are-entirely-diffe/58657132#58657132)
+- Github default branch [main](https://github.blog/changelog/2020-10-01-the-default-branch-for-newly-created-repositories-is-now-main/#:~:text=The%20default%20branch%20name%20for,%2Fsettings%2Frepository%2Ddefaults%20page)
 
 {% if page.comments %} 
 <div id="disqus_thread"></div>
